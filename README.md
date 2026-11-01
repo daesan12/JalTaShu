@@ -100,7 +100,7 @@
 
 ### 서비스와 데이터 처리, 배포 환경의 역할 분리
 
-<a href="docs/readme-assets/architecture.svg"><img src="docs/readme-assets/architecture.svg" width="960" alt="잘타슈 시스템 구성: Server A는 서비스 및 수집, Server B는 데이터 처리, AI 예측 배치, Jenkins와 관측 환경. 개인 담당은 모듈의 실행 환경 및 연결" /></a>
+<a href="docs/readme-assets/infrastructure-architecture.png"><img src="docs/readme-assets/infrastructure-architecture.png" width="960" alt="잘타슈 시스템 구성: Server A는 서비스 및 수집, Server B는 데이터 처리, AI 예측 배치, Jenkins와 관측 환경. 개인 담당은 모듈의 실행 환경 및 연결" /></a>
 
 - **Server A**: Nginx, Frontend 및 Backend, MySQL, Redis, Collector와 OSRM을 실행합니다.
 - **Server B**: Kafka, Spark, AI 예측 배치, Jenkins와 모니터링 도구를 실행합니다.
